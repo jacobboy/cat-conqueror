@@ -1,0 +1,13 @@
+# Vendor kit: ~421 MB of PDFs, Windows drivers and stock firmware.
+# Not committed, but the docs reference it by path — keep your local copy.
+# Re-download from Elegoo if you ever need it again.
+ELEGOO Conqueror Robot Tank Kit 2022.03.23/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
